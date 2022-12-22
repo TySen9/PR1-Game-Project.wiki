@@ -12,7 +12,7 @@ A farmer receives a high volume of orders for the meat he sells over Christmas. 
 
 3. The player will be able to shoot projectiles at incoming animals in order to defeat them.
 
-4. There will be 3 different enemies and a golden apple that move along the stage at varying speeds.
+4. There will be 3 different enemies and a golden apple that heals the player if touched, these move along the stage at varying speeds.
 
 5. When the player loses all of their health a game over screen shows up and you must restart.
 
