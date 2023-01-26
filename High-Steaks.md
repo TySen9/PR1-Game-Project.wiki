@@ -46,9 +46,36 @@ A farmer receives a high volume of orders for the meat he sells over Christmas. 
 
 ## Testing
 
-*losing health
+*losing Health
+before hit
+https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/lose%20life%201.png
+after hit
+https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/lose%20life%202.png
 
+*Scoring
+before score
+https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/before%20hit.png
+after score
+https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/after%20hit.png
 
+*Gaining Health
+Before apple
+https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/before%20apple.png
+After apple
+https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/after%20apple.png
+
+Win screen
+https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/Screenshots/win.png
+Lose screen
+https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/Screenshots/lose.png
+
+## Contributions
+
+*Alexa: Research, added comments and wrote code Game over and difficulty and stopping score change once the game is lost.
+
+*Tyrese: Primary code writing and troubleshooting and combining the research done into the final product.
+
+*Dan: Research, made the wiki and word document for submission.
 
 ## Constraints & Evaluation
 
