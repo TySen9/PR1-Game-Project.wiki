@@ -50,7 +50,7 @@ A farmer receives a high volume of orders for the meat he sells over Christmas. 
 before hit
 ![image](https://user-images.githubusercontent.com/115786371/214969333-e66adf39-6dc1-4d9f-8c30-b6bdbb65c877.png)
 after hit
-https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/lose%20life%202.png
+![image](https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/lose%20life%202.png)
 
 *Scoring
 before score
