@@ -16,7 +16,7 @@ A farmer receives a high volume of orders for the meat he sells over Christmas. 
 
 5. When the player loses all of their health a game over screen shows up and you must restart.
 
-6. When an animal is defeated u gain one score and when one gets through you lose 10 as well as health, the goal of the game is to get to 100.
+6. When an animal is defeated u gain one score and when one gets through you lose 10 as well as health, the goal of the game is to get to 70.
 
 ## Proposed Development
 * IDE: Visual Studio 
