@@ -54,20 +54,20 @@ after hit
 
 *Scoring
 before score
-https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/before%20hit.png
+![image](https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/before%20hit.png)
 after score
-https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/after%20hit.png
+![image](https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/after%20hit.png)
 
 *Gaining Health
 Before apple
-https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/before%20apple.png
+![image](https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/before%20apple.png)
 After apple
-https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/after%20apple.png
+![image](https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/after%20apple.png)
 
 Win screen
-https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/Screenshots/win.png
+![image](https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/Screenshots/win.png)
 Lose screen
-https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/Screenshots/lose.png
+![image](https://github.com/TySen9/PR1-Game-Project/blob/main/Screenshots/Screenshots/lose.png)
 
 ## Contributions
 
