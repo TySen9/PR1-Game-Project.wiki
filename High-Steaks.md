@@ -12,7 +12,7 @@ A farmer receives a high volume of orders for the meat he sells over Christmas. 
 
 3. The player will be able to shoot projectiles at incoming animals in order to defeat them.
 
-4. There will be 3 different enemies and a golden apple that heals the player if touched, these move along the stage at varying speeds.
+4. There will be 3 different enemies and a golden apple that heals the player if touched, these NPC's are different sizes.
 
 5. When the player loses all of their health a game over screen shows up and you must restart.
 
@@ -34,7 +34,23 @@ A farmer receives a high volume of orders for the meat he sells over Christmas. 
 
 * levels that introduce new animals and movement patterns as well as powerups.
 
-## Constraints
+## Design 
+
+* Our character has 5 health (shown at the top left corner) which decreases by 1 each time an animal passes you.
+
+* Score is located in the bottom left of the screen and increases by 5 once you hit an animal and decreases by 10 when they get pass.
+
+*A golden apple periodically enters the stage and if picked up restores the players health by 1, you cannot go over 5 health.
+
+* General gameplay: hit animals with steaks to increase your score, winning the game at 70 points and collecting apples to make sure your health doesn't reach zero in case any animals make it pass.
+
+## Testing
+
+*losing health
+
+
+
+## Constraints & Evaluation
 
 * Planned to use RPG Maker MZ to create our game, but due to assignment constraints, while the program is a viable, industry engine it wasn’t suitable to use in this scenario, so we switched to unity. 
 
