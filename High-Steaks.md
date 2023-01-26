@@ -16,7 +16,7 @@ A farmer receives a high volume of orders for the meat he sells over Christmas. 
 
 5. When the player loses all of their health a game over screen shows up and you must restart.
 
-6. When an animal is defeated u gain one score and when one gets through you lose 10 as well as health, the goal of the game is to get to 70.
+6. When an animal is defeated u gain 5 score and when one gets through you lose 10 as well as 1 health, the goal of the game is to get to 70.
 
 ## Proposed Development
 * IDE: Visual Studio 
@@ -24,7 +24,7 @@ A farmer receives a high volume of orders for the meat he sells over Christmas. 
 * Game Engine: Unity
 
 ## Improvements
-* An improvement would be to add a timer that stops once you reach the goal of 100 score.
+* An improvement would be to add a timer that stops once you reach the goal of 70 score.
 
 * Another improvement would be add extra models for the projectiles such as carrots.
 
